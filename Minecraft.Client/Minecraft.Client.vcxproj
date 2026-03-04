@@ -2103,8 +2103,8 @@
     </Object>
   </ItemGroup>
   <ItemGroup>
-    <SDKReference Include="Xbox GameChat API, Version=8.0" />
-    <SDKReference Include="Xbox Services API, Version=8.0" />
+	  <!-- <SDKReference Include="Xbox GameChat API, Version=8.0" /> Xbox dependecias -->
+	  <!-- <SDKReference Include="Xbox Services API, Version=8.0" /> -->
   </ItemGroup>
   <ItemGroup>
     <Reference Include="windows.xbox.networking.realtimesession">
