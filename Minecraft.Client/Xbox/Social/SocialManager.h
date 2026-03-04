@@ -7,7 +7,7 @@
 #ifndef _SOCIAL_MANAGER_H
 #define _SOCIAL_MANAGER_H
 
-#include <xsocialpost.h>
+// #include <xsocialpost.h>
 
 #define MAX_SOCIALPOST_CAPTION	60
 #define MAX_SOCIALPOST_DESC		100

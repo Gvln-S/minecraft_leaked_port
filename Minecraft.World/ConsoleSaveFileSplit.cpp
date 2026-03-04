@@ -3,7 +3,7 @@
 #include "ConsoleSaveFileSplit.h"
 #include "ConsoleSaveFileConverter.h"
 #include "File.h"
-#include <xuiapp.h>
+// #include <xuiapp.h>
 #include "compression.h"
 #include "..\Minecraft.Client\Minecraft.h"
 #include "..\Minecraft.Client\MinecraftServer.h"

@@ -123,71 +123,14 @@
     <Filter Include="Common\Source Files\Tutorial\Tasks">
       <UniqueIdentifier>{056ec81c-c93f-4c56-9bcb-697cda24a612}</UniqueIdentifier>
     </Filter>
-    <Filter Include="PS3">
-      <UniqueIdentifier>{1511a94f-13bc-49e0-bf75-7cdf98f1e77f}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\4JLibs">
-      <UniqueIdentifier>{f0b2e12a-e042-49bc-a5fa-78d1cf79e5d3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\4JLibs\inc">
-      <UniqueIdentifier>{d2020762-d261-4c89-bbb9-0c7113012882}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\4JLibs\libs">
-      <UniqueIdentifier>{88ebd63d-2bbc-438a-a810-9b26fcfdd908}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\4JLibs\Media">
-      <UniqueIdentifier>{2cf98618-28c5-46df-9ff7-3d331ee4a275}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\GameConfig">
-      <UniqueIdentifier>{3c643f18-092d-4870-a206-8dc906748a64}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files">
-      <UniqueIdentifier>{11cc2598-d569-47ad-8843-7a8296878be9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files\Leaderboards">
-      <UniqueIdentifier>{33371180-d4ec-4439-8a95-059babcc1db9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files\Sentient">
-      <UniqueIdentifier>{c6d264ea-d4ac-4f3f-81f7-0d91fdc27713}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files\Social">
-      <UniqueIdentifier>{bde45e25-7dce-4a39-a2bf-dad234708b07}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\PS3Extras">
-      <UniqueIdentifier>{9685dbaa-ed65-453c-ba57-ec01e59022ae}</UniqueIdentifier>
-    </Filter>
     <Filter Include="net\minecraft\client\renderer\texture">
       <UniqueIdentifier>{92ead381-f2b8-4c6d-a3ca-c6fbc7753361}</UniqueIdentifier>
     </Filter>
     <Filter Include="net\minecraft\client\renderer\texture\custom">
       <UniqueIdentifier>{2031e778-56ff-4126-b09d-4ec59453b21c}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Common\Source Files\DLC">
-      <UniqueIdentifier>{98e39923-fe62-42d5-8650-746c2d61efd2}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Common\Source Files\Audio">
       <UniqueIdentifier>{94298ae6-25e0-4cc9-8c5a-efd53e156baa}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Miles Sound System">
-      <UniqueIdentifier>{a392080f-8e8b-42be-832a-a35869dba580}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Miles Sound System\include">
-      <UniqueIdentifier>{42dca5dc-e462-4537-9929-847a044eb116}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Miles Sound System\lib">
-      <UniqueIdentifier>{0da3a534-f8c9-4d0c-a73f-dfeb402b27c1}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Miles Sound System\lib\spu">
-      <UniqueIdentifier>{a15076ff-0dbe-4fb5-8b58-4ceb4b189c8f}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files\Audio">
-      <UniqueIdentifier>{ebc154be-8d55-478b-9038-856d445aaf15}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\ChunkRebuild_SPU">
-      <UniqueIdentifier>{0749340b-e216-450a-a02e-001917097ba5}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\CompressedTile_SPU">
-      <UniqueIdentifier>{6b6c31a6-0b8d-4dc0-8d6e-38ab6de709ff}</UniqueIdentifier>
     </Filter>
     <Filter Include="Common\Source Files\Localisation">
       <UniqueIdentifier>{d7537fdd-877b-461c-9c86-3235843fcfc0}</UniqueIdentifier>
@@ -219,23 +162,8 @@
     <Filter Include="Common\Source Files\Colours">
       <UniqueIdentifier>{18d3c9bc-132e-4770-a665-fc030eb86394}</UniqueIdentifier>
     </Filter>
-    <Filter Include="PS3\Iggy">
-      <UniqueIdentifier>{e7df083d-5b13-46bc-a5b9-610c3ffb33bc}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Iggy\gdraw">
-      <UniqueIdentifier>{2ef42e03-cbaa-4077-a7f4-008150037f01}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Iggy\include">
-      <UniqueIdentifier>{4d1da71a-dd84-4073-be6d-1e534eca98f3}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Iggy\lib">
-      <UniqueIdentifier>{acb27adb-45a3-45cf-85f5-3ae00cf3357d}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Common\Source Files\zlib">
       <UniqueIdentifier>{3a9d8989-ff64-411c-84ad-b7dfb2520d5a}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\Source Files\Network">
-      <UniqueIdentifier>{4d0806f8-ae38-4bac-8469-0a82fc61eecd}</UniqueIdentifier>
     </Filter>
     <Filter Include="Common\Source Files\UI\Components">
       <UniqueIdentifier>{67f51112-db23-4c8a-af1b-f748f7bbce8f}</UniqueIdentifier>
@@ -261,18 +189,6 @@
     <Filter Include="Common\Source Files\Leaderboards">
       <UniqueIdentifier>{3eefa342-44e2-493a-9165-40f85bcef557}</UniqueIdentifier>
     </Filter>
-    <Filter Include="PS3\SPUObjFiles">
-      <UniqueIdentifier>{262a14ae-51b7-4d11-be00-2bf7840dc67d}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\SPUObjFiles\Release">
-      <UniqueIdentifier>{40ad6aa5-e972-4aaf-bbb0-c783e72fb341}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\SPUObjFiles\Debug">
-      <UniqueIdentifier>{d705167f-d99e-49b5-a667-24c0c2fe7bcc}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="PS3\SPUObjFiles\ContentPackage">
-      <UniqueIdentifier>{d52b4de1-b2d7-4c80-afb4-7c6edae1efcb}</UniqueIdentifier>
-    </Filter>
     <Filter Include="net\minecraft\server\commands">
       <UniqueIdentifier>{34edb787-189e-49c7-8412-f5def16b6f99}</UniqueIdentifier>
     </Filter>
@@ -285,45 +201,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="ReadMe.txt" />
-    <None Include="PS3\Miles\lib\audps3.a">
-      <Filter>PS3\Miles Sound System\lib</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\fltps3.a">
-      <Filter>PS3\Miles Sound System\lib</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\mssps3.a">
-      <Filter>PS3\Miles Sound System\lib</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\binkaspu.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssppu_raw.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssppu_spurs.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssppu_sputhreads.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssspu.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssspu_raw.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssspu_spurs.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Miles\lib\spu\mssspu_sputhreads.a">
-      <Filter>PS3\Miles Sound System\lib\spu</Filter>
-    </None>
-    <None Include="PS3\Iggy\gdraw\gdraw_ps3gcm_shaders.inl">
-      <Filter>PS3\Iggy\gdraw</Filter>
-    </None>
-    <None Include="PS3\Iggy\gdraw\gdraw_shared.inl">
-      <Filter>PS3\Iggy\gdraw</Filter>
-    </None>
     <None Include="Network Implementation Notes.txt">
       <Filter>Common\Source Files\Network</Filter>
     </None>
@@ -1154,48 +1031,6 @@
     <ClInclude Include="Common\Potion_Macros.h">
       <Filter>Common</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\4JLibs\inc\4J_Input.h">
-      <Filter>PS3\4JLibs\inc</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\4JLibs\inc\4J_Profile.h">
-      <Filter>PS3\4JLibs\inc</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\4JLibs\inc\4J_Render.h">
-      <Filter>PS3\4JLibs\inc</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\4JLibs\inc\4J_Storage.h">
-      <Filter>PS3\4JLibs\inc</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Social\SocialManager.h">
-      <Filter>PS3\Source Files\Social</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\DynamicConfigurations.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\MinecraftTelemetry.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\SentientManager.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\SentientStats.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\SentientTelemetryCommon.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Sentient\TelemetryEnum.h">
-      <Filter>PS3\Source Files\Sentient</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Minecraft_Macros.h">
-      <Filter>PS3\Source Files</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\Ps3Stubs.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\Ps3Types.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
     <ClInclude Include="Common\Console_Awards_enum.h">
       <Filter>Common\Source Files</Filter>
     </ClInclude>
@@ -1216,9 +1051,6 @@
     </ClInclude>
     <ClInclude Include="Common\GameRules\ConsoleGameRulesConstants.h">
       <Filter>Common\Source Files\GameRules</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3_App.h">
-      <Filter>PS3</Filter>
     </ClInclude>
     <ClInclude Include="AbstractTexturePack.h">
       <Filter>net\minecraft\client\skins</Filter>
@@ -1262,12 +1094,6 @@
     <ClInclude Include="CompassTexture.h">
       <Filter>net\minecraft\client\renderer\texture\custom</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\winerror.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\TLSStorage.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
     <ClInclude Include="PreStitchedTextureMap.h">
       <Filter>net\minecraft\client\renderer\texture</Filter>
     </ClInclude>
@@ -1277,32 +1103,11 @@
     <ClInclude Include="DLCTexturePack.h">
       <Filter>net\minecraft\client\skins</Filter>
     </ClInclude>
-    <ClInclude Include="Common\DLC\DLCCapeFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCManager.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCPack.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCSkinFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCTextureFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
     <ClInclude Include="BufferedImage.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Orbis\GameConfig\Minecraft.spa.h">
       <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCUIDataFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
     </ClInclude>
     <ClInclude Include="EnderParticle.h">
       <Filter>net\minecraft\client\particle</Filter>
@@ -1334,272 +1139,14 @@
     <ClInclude Include="VillagerGolemRenderer.h">
       <Filter>net\minecraft\client\renderer\entity</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\Miles\include\mss.h">
-      <Filter>PS3\Miles Sound System\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Miles\include\rrCore.h">
-      <Filter>PS3\Miles Sound System\include</Filter>
-    </ClInclude>
     <ClInclude Include="Common\Audio\Consoles_SoundEngine.h">
       <Filter>Common\Source Files\Audio</Filter>
     </ClInclude>
     <ClInclude Include="Common\Audio\SoundEngine.h">
       <Filter>Common\Source Files\Audio</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\C4JThread_SPU.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\ThinFenceTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Tile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TileRenderer_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TntTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TopSnowTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TorchTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TrapDoorTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TreeTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\VineTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\WaterLilyTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\WebTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\WoodTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\WorkbenchTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\BedTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\BookshelfTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\BrewingStandTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Bush_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\ButtonTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\CactusTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\CakeTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\CauldronTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\ChestTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\ChunkRebuildData.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\CocoaTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\CropTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DetectorRailTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DiodeTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Direction_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DirectionalTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DirtTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DispenserTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\DoorTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\EggTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\EnchantmentTableTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\EntityTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Facing_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\FarmTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\FenceGateTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\FenceTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\FireTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\FurnaceTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\GlassTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\GrassTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\HalfSlabTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\HalfTransparentTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\HugeMushroomTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\IceTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Icon_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\LadderTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\LeafTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\LeverTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\LiquidTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Material_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\MelonTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Mushroom_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\MycelTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\NetherStalkTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PistonBaseTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PistonExtensionTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PistonMovingPiece_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PortalTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PressurePlateTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\PumpkinTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\RailTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\RecordPlayerTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\RedlightTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\RedStoneDustTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\ReedTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\SandStoneTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Sapling_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\SignTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\SmoothStoneBrickTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\StairTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\stdafx.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\StemTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\StoneMonsterTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\stubs_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TallGrass_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\Tesselator_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TheEndPortal_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\ChunkUpdate\TheEndPortalFrameTile_SPU.h">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\SPU_Tasks\CompressedTile\CompressedTileStorage_SPU.h">
-      <Filter>PS3\CompressedTile_SPU</Filter>
-    </ClInclude>
     <ClInclude Include="StringTable.h">
       <Filter>Common\Source Files\Localisation</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCLocalisationFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
     </ClInclude>
     <ClInclude Include="Common\GameRules\LevelGenerationOptions.h">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
@@ -1618,12 +1165,6 @@
     </ClInclude>
     <ClInclude Include="Common\GameRules\LevelRules.h">
       <Filter>Common\Source Files\GameRules\LevelRules</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCGameRulesFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\C4JSpursJob.h">
-      <Filter>PS3</Filter>
     </ClInclude>
     <ClInclude Include="Common\GameRules\GameRulesInstance.h">
       <Filter>Common\Source Files\GameRules\LevelRules\Rules</Filter>
@@ -1664,44 +1205,8 @@
     <ClInclude Include="SkeletonHeadModel.h">
       <Filter>net\minecraft\client\model</Filter>
     </ClInclude>
-    <ClInclude Include="Common\DLC\DLCAudioFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
     <ClInclude Include="Common\Colours\ColourTable.h">
       <Filter>Common\Source Files\Colours</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCColourTableFile.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCGameRulesHeader.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="Common\DLC\DLCGameRules.h">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3_UIController.h">
-      <Filter>PS3</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\gdraw\gdraw_ps3gcm.h">
-      <Filter>PS3\Iggy\gdraw</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\gdraw.h">
-      <Filter>PS3\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\iggy.h">
-      <Filter>PS3\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\iggyexpruntime.h">
-      <Filter>PS3\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\iggyperfmon.h">
-      <Filter>PS3\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\iggyperfmon_ps3.h">
-      <Filter>PS3\Iggy\include</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Iggy\include\rrCore.h">
-      <Filter>PS3\Iggy\include</Filter>
     </ClInclude>
     <ClInclude Include="Common\zlib\crc32.h">
       <Filter>Common\Source Files\zlib</Filter>
@@ -1754,9 +1259,6 @@
     <ClInclude Include="Common\Network\GameNetworkManager.h">
       <Filter>Common\Source Files\Network</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\EdgeZLib.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIScene_MainMenu.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
     </ClInclude>
@@ -1774,9 +1276,6 @@
     </ClInclude>
     <ClInclude Include="Common\UI\UIScene_LoadMenu.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\PS3Maths.h">
-      <Filter>PS3\PS3Extras</Filter>
     </ClInclude>
     <ClInclude Include="Common\UI\UIScene_CreateWorldMenu.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
@@ -1946,9 +1445,6 @@
     <ClInclude Include="Common\UI\UIScene_Intro.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\Passphrase\ps3__np_conf.h">
-      <Filter>PS3</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIScene_SaveMessage.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
     </ClInclude>
@@ -1972,15 +1468,6 @@
     </ClInclude>
     <ClInclude Include="Common\UI\UIControl_TexturePackList.h">
       <Filter>Common\Source Files\UI\Controls</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Network\SonyVoiceChat.h">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Leaderboards\PS3LeaderboardManager.h">
-      <Filter>PS3\Source Files\Leaderboards</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Leaderboards\base64.h">
-      <Filter>PS3\Source Files\Leaderboards</Filter>
     </ClInclude>
     <ClInclude Include="Common\Leaderboards\LeaderboardManager.h">
       <Filter>Common\Source Files\Leaderboards</Filter>
@@ -2024,9 +1511,6 @@
     <ClInclude Include="Common\UI\UIControl_DLCList.h">
       <Filter>Common\Source Files\UI\Controls</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\PS3Strings.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIScene_InGameHostOptionsMenu.h">
       <Filter>Common\Source Files\UI\Scenes\In-Game Menu Screens</Filter>
     </ClInclude>
@@ -2048,9 +1532,6 @@
     <ClInclude Include="Common\UI\UIScene_InGamePlayerOptionsMenu.h">
       <Filter>Common\Source Files\UI\Scenes\In-Game Menu Screens</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\PS3Extras\ShutdownManager.h">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIScene_TrialExitUpsell.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
     </ClInclude>
@@ -2063,17 +1544,11 @@
     <ClInclude Include="Common\UI\UIComponent_PressStartToPlay.h">
       <Filter>Common\Source Files\UI\Components</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\4JLibs\STO_TitleSmallStorage.h">
-      <Filter>PS3\4JLibs</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIComponent_MenuBackground.h">
       <Filter>Common\Source Files\UI\Components</Filter>
     </ClInclude>
     <ClInclude Include="Common\UI\UIScene_EULA.h">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\PS3_PlayerUID.h">
-      <Filter>PS3\Source Files</Filter>
     </ClInclude>
     <ClInclude Include="Common\UI\UIControl_DynamicLabel.h">
       <Filter>Common\Source Files\UI\Controls</Filter>
@@ -2114,9 +1589,6 @@
     <ClInclude Include="Common\Network\Sony\SQRNetworkManager.h">
       <Filter>Common\Source Files\Network\Sony</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\Network\SQRNetworkManager_PS3.h">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClInclude>
     <ClInclude Include="Common\Network\Sony\PlatformNetworkManagerSony.h">
       <Filter>Common\Source Files\Network\Sony</Filter>
     </ClInclude>
@@ -2128,12 +1600,6 @@
     </ClInclude>
     <ClInclude Include="Common\Network\Sony\SonyCommerce.h">
       <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Network\SonyCommerce_PS3.h">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClInclude>
-    <ClInclude Include="PS3\Network\SonyHttp_PS3.h">
-      <Filter>PS3\Source Files\Network</Filter>
     </ClInclude>
     <ClInclude Include="Common\GameRules\StartFeature.h">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
@@ -2153,9 +1619,6 @@
     <ClInclude Include="Common\Network\Sony\SonyRemoteStorage.h">
       <Filter>Common\Source Files\Network\Sony</Filter>
     </ClInclude>
-    <ClInclude Include="PS3\Network\SonyRemoteStorage_PS3.h">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClInclude>
     <ClInclude Include="Common\UI\UIComponent_DebugUIMarketingGuide.h">
       <Filter>Common\Source Files\UI\Components</Filter>
     </ClInclude>
@@ -2174,6 +1637,7 @@
     <ClInclude Include="Common\UI\UIScene_Keyboard.h">
       <Filter>Common\Source Files\UI\Scenes</Filter>
     </ClInclude>
+    <ClInclude Include="xuiapp.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="stdafx.cpp">
@@ -2956,12 +2420,6 @@
     <ClCompile Include="Common\Tutorial\LookAtTileHint.cpp">
       <Filter>Common\Source Files\Tutorial\Hints</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\PS3_Minecraft.cpp">
-      <Filter>PS3\Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\Ps3Stubs.cpp">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClCompile>
     <ClCompile Include="Common\Console_Utils.cpp">
       <Filter>Common\Source Files</Filter>
     </ClCompile>
@@ -2970,9 +2428,6 @@
     </ClCompile>
     <ClCompile Include="Common\GameRules\ConsoleGenerateStructure.cpp">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3_App.cpp">
-      <Filter>PS3</Filter>
     </ClCompile>
     <ClCompile Include="AbstractTexturePack.cpp">
       <Filter>net\minecraft\client\skins</Filter>
@@ -3016,9 +2471,6 @@
     <ClCompile Include="CompassTexture.cpp">
       <Filter>net\minecraft\client\renderer\texture\custom</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\TLSStorage.cpp">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClCompile>
     <ClCompile Include="TexturePack.cpp">
       <Filter>net\minecraft\client\skins</Filter>
     </ClCompile>
@@ -3030,27 +2482,6 @@
     </ClCompile>
     <ClCompile Include="DLCTexturePack.cpp">
       <Filter>net\minecraft\client\skins</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCCapeFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCManager.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCPack.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCSkinFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCTextureFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCUIDataFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
     </ClCompile>
     <ClCompile Include="EnderParticle.cpp">
       <Filter>net\minecraft\client\particle</Filter>
@@ -3079,71 +2510,8 @@
     <ClCompile Include="Common\Audio\SoundNames.cpp">
       <Filter>Common\Source Files\Audio</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\C4JThread_SPU.cpp">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\ChunkRebuildData.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\DiodeTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\Direction_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\DoorTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\Facing_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\FenceTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\GrassTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\HalfSlabTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\Icon_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\LeafTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\LiquidTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\PressurePlateTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\StairTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\TallGrass_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\Tesselator_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\ThinFenceTile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\Tile_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\ChunkUpdate\TileRenderer_SPU.cpp">
-      <Filter>PS3\ChunkRebuild_SPU</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\SPU_Tasks\CompressedTile\CompressedTileStorage_SPU.cpp">
-      <Filter>PS3\CompressedTile_SPU</Filter>
-    </ClCompile>
     <ClCompile Include="StringTable.cpp">
       <Filter>Common\Source Files\Localisation</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCLocalisationFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
     </ClCompile>
     <ClCompile Include="Common\GameRules\LevelGenerationOptions.cpp">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
@@ -3162,12 +2530,6 @@
     </ClCompile>
     <ClCompile Include="Common\GameRules\LevelRules.cpp">
       <Filter>Common\Source Files\GameRules\LevelRules</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCGameRulesFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\C4JSpursJob.cpp">
-      <Filter>PS3</Filter>
     </ClCompile>
     <ClCompile Include="Common\GameRules\GameRuleManager.cpp">
       <Filter>Common\Source Files\GameRules</Filter>
@@ -3202,23 +2564,8 @@
     <ClCompile Include="SkeletonHeadModel.cpp">
       <Filter>net\minecraft\client\model</Filter>
     </ClCompile>
-    <ClCompile Include="Common\DLC\DLCAudioFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
     <ClCompile Include="Common\Colours\ColourTable.cpp">
       <Filter>Common\Source Files\Colours</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCColourTableFile.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="Common\DLC\DLCGameRulesHeader.cpp">
-      <Filter>Common\Source Files\DLC</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3_UIController.cpp">
-      <Filter>PS3</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Iggy\gdraw\gdraw_ps3gcm.cpp">
-      <Filter>PS3\Iggy\gdraw</Filter>
     </ClCompile>
     <ClCompile Include="Common\zlib\adler32.c">
       <Filter>Common\Source Files\zlib</Filter>
@@ -3265,9 +2612,6 @@
     <ClCompile Include="Common\zlib\zutil.c">
       <Filter>Common\Source Files\zlib</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\Audio\PS3_SoundEngine.cpp">
-      <Filter>PS3\Source Files\Audio</Filter>
-    </ClCompile>
     <ClCompile Include="Common\UI\UIBitmapFont.cpp">
       <Filter>Common\Source Files\UI</Filter>
     </ClCompile>
@@ -3279,9 +2623,6 @@
     </ClCompile>
     <ClCompile Include="Common\Network\GameNetworkManager.cpp">
       <Filter>Common\Source Files\Network</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\EdgeZLib.cpp">
-      <Filter>PS3\PS3Extras</Filter>
     </ClCompile>
     <ClCompile Include="Common\UI\UIScene_MainMenu.cpp">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
@@ -3478,15 +2819,6 @@
     <ClCompile Include="Common\UI\UIControl_TexturePackList.cpp">
       <Filter>Common\Source Files\UI\Controls</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\Network\SonyVoiceChat.cpp">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Leaderboards\PS3LeaderboardManager.cpp">
-      <Filter>PS3\Source Files\Leaderboards</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Leaderboards\base64.cpp">
-      <Filter>PS3\Source Files\Leaderboards</Filter>
-    </ClCompile>
     <ClCompile Include="Common\Leaderboards\LeaderboardManager.cpp">
       <Filter>Common\Source Files\Leaderboards</Filter>
     </ClCompile>
@@ -3529,9 +2861,6 @@
     <ClCompile Include="Common\UI\UIControl_DLCList.cpp">
       <Filter>Common\Source Files\UI\Controls</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\PS3Strings.cpp">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClCompile>
     <ClCompile Include="Common\UI\UIScene_InGameHostOptionsMenu.cpp">
       <Filter>Common\Source Files\UI\Scenes\In-Game Menu Screens</Filter>
     </ClCompile>
@@ -3553,9 +2882,6 @@
     <ClCompile Include="Common\UI\UIScene_InGamePlayerOptionsMenu.cpp">
       <Filter>Common\Source Files\UI\Scenes\In-Game Menu Screens</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\PS3Extras\ShutdownManager.cpp">
-      <Filter>PS3\PS3Extras</Filter>
-    </ClCompile>
     <ClCompile Include="Common\UI\UIScene_TrialExitUpsell.cpp">
       <Filter>Common\Source Files\UI\Scenes\Frontend Menu screens</Filter>
     </ClCompile>
@@ -3568,9 +2894,6 @@
     <ClCompile Include="Common\UI\UIComponent_PressStartToPlay.cpp">
       <Filter>Common\Source Files\UI\Components</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\4JLibs\STO_TitleSmallStorage.cpp">
-      <Filter>PS3\4JLibs</Filter>
-    </ClCompile>
     <ClCompile Include="Common\UI\UIComponent_MenuBackground.cpp">
       <Filter>Common\Source Files\UI\Components</Filter>
     </ClCompile>
@@ -3579,9 +2902,6 @@
     </ClCompile>
     <ClCompile Include="Common\Audio\Consoles_SoundEngine.cpp">
       <Filter>Common\Source Files\Audio</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\PS3_PlayerUID.cpp">
-      <Filter>PS3\Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Common\UI\UIControl_DynamicLabel.cpp">
       <Filter>Common\Source Files\UI\Controls</Filter>
@@ -3625,17 +2945,8 @@
     <ClCompile Include="Common\Network\Sony\SQRNetworkPlayer.cpp">
       <Filter>Common\Source Files\Network\Sony</Filter>
     </ClCompile>
-    <ClCompile Include="PS3\Network\SQRNetworkManager_PS3.cpp">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClCompile>
     <ClCompile Include="Common\Network\Sony\SonyHttp.cpp">
       <Filter>Common\Source Files\Network\Sony</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Network\SonyHttp_PS3.cpp">
-      <Filter>PS3\Source Files\Network</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Network\SonyCommerce_PS3.cpp">
-      <Filter>PS3\Source Files\Network</Filter>
     </ClCompile>
     <ClCompile Include="Common\GameRules\StartFeature.cpp">
       <Filter>Common\Source Files\GameRules\LevelGeneration</Filter>
@@ -3654,9 +2965,6 @@
     </ClCompile>
     <ClCompile Include="Common\UI\UIFontData.cpp">
       <Filter>Common\Source Files\UI</Filter>
-    </ClCompile>
-    <ClCompile Include="PS3\Network\SonyRemoteStorage_PS3.cpp">
-      <Filter>PS3\Source Files\Network</Filter>
     </ClCompile>
     <ClCompile Include="Common\Network\Sony\SonyRemoteStorage.cpp">
       <Filter>Common\Source Files\Network\Sony</Filter>
@@ -3682,144 +2990,5 @@
     <ClCompile Include="WinMain.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <Library Include="PS3\Iggy\lib\libiggy_ps3.a">
-      <Filter>PS3\Iggy\lib</Filter>
-    </Library>
-    <Library Include="PS3\Iggy\lib\libiggyexpruntime_ps3.a">
-      <Filter>PS3\Iggy\lib</Filter>
-    </Library>
-    <Library Include="PS3\Iggy\lib\libiggyperfmon_ps3.a">
-      <Filter>PS3\Iggy\lib</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Input.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Input_d.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Profile.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Profile_d.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Render.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Render_d.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Storage.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Storage_d.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Input_r.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Profile_r.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Render_r.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="PS3\4JLibs\libs\4J_Storage_r.a">
-      <Filter>PS3\4JLibs\libs</Filter>
-    </Library>
-  </ItemGroup>
-  <ItemGroup>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\ChunkUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\CompressedTile.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\CompressedTileStorage_compress.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\LevelRenderer_cull.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\LevelRenderer_FindNearestChunk.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\LevelRenderer_zSort.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\PerlinNoise.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\Renderer_TextureUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\Texture_blit.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\ChunkUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\CompressedTile.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\CompressedTileStorage_compress.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\LevelRenderer_cull.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\LevelRenderer_FindNearestChunk.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\LevelRenderer_zSort.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\PerlinNoise.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\Renderer_TextureUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\Texture_blit.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\ChunkUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\CompressedTile.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\CompressedTileStorage_compress.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\LevelRenderer_cull.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\LevelRenderer_FindNearestChunk.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\LevelRenderer_zSort.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\PerlinNoise.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\Renderer_TextureUpdate.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\Texture_blit.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Release\CompressedTileStorage_getData.ppu.o">
-      <Filter>PS3\SPUObjFiles\Release</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\Debug\CompressedTileStorage_getData.ppu.o">
-      <Filter>PS3\SPUObjFiles\Debug</Filter>
-    </Object>
-    <Object Include="PS3\SPU_Tasks\ObjFiles\ContentPackage\CompressedTileStorage_getData.ppu.o">
-      <Filter>PS3\SPUObjFiles\ContentPackage</Filter>
-    </Object>
   </ItemGroup>
 </Project>

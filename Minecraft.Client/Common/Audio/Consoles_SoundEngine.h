@@ -9,7 +9,7 @@
 #else
 // 4J Stu - Temp define to get Miles to link, can likely be removed when we get a new version of Miles
 #define _SEKRIT2
-#include "..\..\Orbis\Miles\include\mss.h"
+// #include "..\..\Orbis\Miles\include\mss.h"
 #endif
 
 typedef struct

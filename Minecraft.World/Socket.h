@@ -1,7 +1,6 @@
 #pragma once
-#include <xrnm.h>
 #include <queue>
-#include <qnet.h>
+// #include <qnet.h>
 #include "InputStream.h"
 #include "OutputStream.h"
 

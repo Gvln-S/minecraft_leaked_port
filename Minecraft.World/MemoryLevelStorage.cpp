@@ -1,3 +1,4 @@
+#if 0
 #include "stdafx.h"
 #include "net.minecraft.world.entity.player.h"
 #include "net.minecraft.world.level.h"
@@ -61,3 +62,4 @@ ConsoleSavePath MemoryLevelStorage::getDataFile(const wstring& id)
 {
 	return ConsoleSaveFile(wstring(L""));
 }
+#endif

@@ -88,11 +88,11 @@ typedef unsigned __int64 __uint64;
 	#include "PS3\4JLibs\inc\4J_Profile.h"
 	#include "PS3\4JLibs\inc\4J_Render.h"
 	#include "PS3\4JLibs\inc\4J_Storage.h"
-#else
-	#include "Orbis\4JLibs\inc\4J_Input.h"	
-	#include "Orbis\4JLibs\inc\4J_Profile.h"
-	#include "Orbis\4JLibs\inc\4J_Render.h"
-	#include "Orbis\4JLibs\inc\4J_Storage.h"
+// #else
+	// #include "Orbis\4JLibs\inc\4J_Input.h"	
+	// #include "Orbis\4JLibs\inc\4J_Profile.h"
+	// #include "Orbis\4JLibs\inc\4J_Render.h"
+	// #include "Orbis\4JLibs\inc\4J_Storage.h"
 #endif
 
 #include "Textures.h"
@@ -138,19 +138,23 @@ typedef unsigned __int64 __uint64;
 	#include "PS3\Iggy\gdraw\gdraw_ps3gcm.h"
 	#include "PS3\PS3_UIController.h"
 #else
-	#include "Orbis\Sentient\MinecraftTelemetry.h"
-	#include "OrbisMedia\strings.h"
-	#include "Orbis\Orbis_App.h"
-	#include "Orbis\Sentient\SentientTelemetryCommon.h"
-	#include "Orbis\Sentient\DynamicConfigurations.h"
-	#include "Orbis\GameConfig\Minecraft.spa.h"
-	#include "OrbisMedia\4J_strings.h"
-	#include "Orbis\XML\ATGXmlParser.h"	
-	#include "Windows64\Social\SocialManager.h"
+	// --- COMENTAMOS TODO LO DE PS4 (ORBIS) PARA PC ---
+	// #include "Orbis\Sentient\MinecraftTelemetry.h"
+	// #include "OrbisMedia\strings.h"
+	// #include "Orbis\Orbis_App.h"
+	// #include "Orbis\Sentient\SentientTelemetryCommon.h"
+	// #include "Orbis\Sentient\DynamicConfigurations.h"
+	// #include "Orbis\GameConfig\Minecraft.spa.h"
+	// #include "OrbisMedia\4J_strings.h"
+	// #include "Orbis\XML\ATGXmlParser.h"	
+
+	// Dejamos solo los de Windows y Comunes
+	// #include "Windows64\Social\SocialManager.h"
 	#include "Common\Audio\SoundEngine.h"
-	#include "Orbis\Iggy\include\iggy.h"
-	#include "Orbis\Iggy\gdraw\gdraw_orbis.h"
-	#include "Orbis\Orbis_UIController.h"
+
+// #include "Orbis\Iggy\include\iggy.h"
+// #include "Orbis\Iggy\gdraw\gdraw_orbis.h"
+// #include "Orbis\Orbis_UIController.h"
 #endif
 
 #include "Common\ConsoleGameMode.h"
@@ -184,3 +188,5 @@ typedef unsigned __int64 __uint64;
 #endif
 
 void MemSect(int sect);
+
+#include "extraX64.h"

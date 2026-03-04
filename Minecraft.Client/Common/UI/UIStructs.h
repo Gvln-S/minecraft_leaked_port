@@ -4,6 +4,10 @@
 
 #include "UIEnums.h"
 
+#ifndef MAX_SAVEFILENAME_LENGTH
+#define MAX_SAVEFILENAME_LENGTH 42 // Valor estándar de Xbox para nombres de archivo
+#endif
+
 class Container;
 class Inventory;
 class BrewingStandTileEntity;

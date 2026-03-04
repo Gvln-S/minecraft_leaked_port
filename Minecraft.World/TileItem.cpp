@@ -13,8 +13,8 @@ using namespace std;
 #include "facing.h"
 
 // 4J-PB - for the debug option of not removing items
-#include <xuiresource.h>
-#include <xuiapp.h>
+// #include <xuiresource.h>
+// #include <xuiapp.h>
 
 
 TileItem::TileItem(int id) : Item(id) 

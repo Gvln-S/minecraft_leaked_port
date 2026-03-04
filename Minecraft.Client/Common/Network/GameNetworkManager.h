@@ -1,7 +1,7 @@
 #pragma once
 using namespace std;
 #include <vector>
-#include <qnet.h>
+// #include <qnet.h>
 #include "..\..\..\Minecraft.World\C4JThread.h"
 #include "NetworkPlayerInterface.h"
 #if defined __PS3__

@@ -7,8 +7,8 @@
 #include "TilePlanterItem.h"
 #include "GenericStats.h"
 // 4J-PB - for the debug option of not removing items
-#include <xuiresource.h>
-#include <xuiapp.h>
+// #include <xuiresource.h>
+// #include <xuiapp.h>
 
 TilePlanterItem::TilePlanterItem(int id, Tile *tile) : Item(id)
 {

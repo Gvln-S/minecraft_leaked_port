@@ -31,7 +31,7 @@
 #include "WeighedRandom.h"
 
 #include "ConsoleSaveFile.h"
-#include <xuiapp.h>
+//#include <xuiapp.h>
 #include "..\Minecraft.Client\Minecraft.h"
 #include "..\Minecraft.Client\LevelRenderer.h"
 #include "SoundTypes.h"

@@ -159,9 +159,6 @@
     <Filter Include="net\minecraft\world\item\enchantment">
       <UniqueIdentifier>{05f1cf3e-10f1-40a0-a72d-99bdd4d783d4}</UniqueIdentifier>
     </Filter>
-    <Filter Include="x64headers">
-      <UniqueIdentifier>{5c427349-fbbe-49db-b81c-bc7d7b32b7fc}</UniqueIdentifier>
-    </Filter>
     <Filter Include="ConsoleJavaLibs">
       <UniqueIdentifier>{6eaf883b-3e1e-4f06-93b9-360395bc9902}</UniqueIdentifier>
     </Filter>
@@ -2221,27 +2218,6 @@
     <ClInclude Include="FireChargeItem.h">
       <Filter>net\minecraft\world\item</Filter>
     </ClInclude>
-    <ClInclude Include="x64headers\extraX64.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\qnet.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\xmcore.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\xrnm.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\xsocialpost.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\xuiapp.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
-    <ClInclude Include="x64headers\xuiresource.h">
-      <Filter>x64headers</Filter>
-    </ClInclude>
     <ClInclude Include="ConsoleSaveFile.h">
       <Filter>ConsoleHelpers\ConsoleSaveFileIO</Filter>
     </ClInclude>
@@ -2777,6 +2753,18 @@
       <Filter>ConsoleHelpers</Filter>
     </ClInclude>
     <ClInclude Include="extraX64.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Minecraft.Client\xuiapp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="xmcore.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="xrnm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="qnet.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

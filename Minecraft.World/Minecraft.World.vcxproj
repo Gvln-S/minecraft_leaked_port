@@ -125,6 +125,13 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <DisableSpecificWarnings>5208</DisableSpecificWarnings>
+      <SupportJustMyCode>true</SupportJustMyCode>
+      <ForcedIncludeFiles>extraX64.h</ForcedIncludeFiles>
+    </ClCompile>
+  </ItemDefinitionGroup>
   <ItemGroup>
     <None Include="..\Minecraft.Client\Xbox\res\audio\Minecraft.xgs">
       <FileType>Document</FileType>
@@ -138,6 +145,7 @@
     <None Include="Tag.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\Minecraft.Client\xuiapp.h" />
     <ClInclude Include="AABB.h" />
     <ClInclude Include="Abilities.h" />
     <ClInclude Include="AbstractContainerMenu.h" />
@@ -399,6 +407,7 @@
     <ClInclude Include="PotionBrewing.h" />
     <ClInclude Include="PotionItem.h" />
     <ClInclude Include="ProtectionEnchantment.h" />
+    <ClInclude Include="qnet.h" />
     <ClInclude Include="QuartzBlockTile.h" />
     <ClInclude Include="RandomLookAroundGoal.h" />
     <ClInclude Include="RandomPos.h" />
@@ -449,13 +458,8 @@
     <ClInclude Include="C4JThread.h">
     </ClInclude>
     <ClInclude Include="WoolCarpetTile.h" />
-    <ClInclude Include="x64headers\extraX64.h" />
-    <ClInclude Include="x64headers\qnet.h" />
-    <ClInclude Include="x64headers\xmcore.h" />
-    <ClInclude Include="x64headers\xrnm.h" />
-    <ClInclude Include="x64headers\xsocialpost.h" />
-    <ClInclude Include="x64headers\xuiapp.h" />
-    <ClInclude Include="x64headers\xuiresource.h" />
+    <ClInclude Include="xmcore.h" />
+    <ClInclude Include="xrnm.h" />
     <ClInclude Include="XZPacket.h" />
     <ClInclude Include="ShoreLayer.h" />
     <ClInclude Include="SmallFireball.h" />

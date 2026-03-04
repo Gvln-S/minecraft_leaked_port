@@ -154,7 +154,7 @@ protected:
 	FileEntry *AddFile( const wstring &name, unsigned int length = 0 );
 	void RemoveFile( FileEntry * );
 	void WriteHeader( LPVOID saveMem );
-	void ReadHeader( LPVOID saveMem, ESavePlatform plat = SAVE_FILE_PLATFORM_LOCAL );
+	void ReadHeader( LPVOID saveMem, ESavePlatform plat = (ESavePlatform)0 );
 
 	unsigned int GetStartOfNextData();
 
@@ -183,7 +183,7 @@ protected:
 	ESavePlatform getSavePlatform() { return m_savePlatform; }
 	void setPlatform(ESavePlatform plat) { m_savePlatform = plat; }
 	bool isSaveEndianDifferent() { return m_saveEndian != m_localEndian; }
-	void setLocalPlatform() { m_savePlatform = SAVE_FILE_PLATFORM_LOCAL; m_saveEndian = m_localEndian; }
+	void setLocalPlatform() { m_savePlatform = (ESavePlatform)0; m_saveEndian = m_localEndian; }
 	ByteOrder getSaveEndian() { return m_saveEndian; }
 	static ByteOrder getLocalEndian() { return m_localEndian; }
 	void setEndian(ByteOrder endian) { m_saveEndian = endian; }

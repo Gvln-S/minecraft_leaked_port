@@ -1,16 +1,16 @@
 #pragma once
+#include "..\..\Minecraft.World\extraX64.h"
 
 using namespace std;
 
 #include "Audio/Consoles_SoundEngine.h"
 
-#include <xuiapp.h>
+// #include "..\xuiapp.h"
 #include "..\Common\Tutorial\TutorialEnum.h"
 
 #include "UI\UIStructs.h"
 
 #include "..\..\Minecraft.World\DisconnectPacket.h"
-#include <xsocialpost.h>
 
 #include "..\StringTable.h"
 #include "..\Common\DLC\DLCManager.h"
@@ -18,6 +18,7 @@ using namespace std;
 #include "..\Common\GameRules\GameRuleManager.h"
 #include "..\SkinBox.h"
 #include "..\ArchiveFile.h"
+#include "..\..\Minecraft.World\extraX64.h"
 
 typedef struct _JoinFromInviteData
 {
@@ -614,7 +615,7 @@ public:
 	// 4J Stu - We need to be able to detect when a guest player signs in or out causing other guest players to change their xuid
 	// The simplest way to do this is to check if their guest number has changed, so store the last known one here
 	// 4J Stu - Now storing the whole XUSER_SIGNIN_INFO so we can detect xuid changes
-	XUSER_SIGNIN_INFO m_currentSigninInfo[XUSER_MAX_COUNT];
+	SIGNIN_INFO m_currentSigninInfo[XUSER_MAX_COUNT];
 
 	//void OverrideFontRenderer(bool set, bool immediate = true);
 //	void ToggleFontRenderer() { OverrideFontRenderer(!m_bFontRendererOverridden,false); }

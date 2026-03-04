@@ -195,7 +195,7 @@ protected:
 	DsEnteredBiome		*enteredBiome;
 
 	GUID				playerSessionId;
-	Platform::String^	multiplayerCorrelationId;
+	// Platform::String^	multiplayerCorrelationId;
 
 public:
 	DurangoStats();
@@ -297,7 +297,7 @@ public:
 	static void generatePlayerSession();
 	static LPCGUID getPlayerSession();
 
-	static void setMultiplayerCorrelationId(Platform::String^ mpcId);
+	// static void setMultiplayerCorrelationId(Platform::String^ mpcId);
 	static LPCWSTR getMultiplayerCorrelationId();
 
 	static LPCWSTR getUserId(shared_ptr<LocalPlayer> plr);
